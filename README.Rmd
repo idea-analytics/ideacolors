@@ -28,10 +28,11 @@ The point is to help us innovate on the content of our visualizations rather tha
 
 Since this is an internal package, you need to install the development version from [GitHub](https://github.com/) with:
 
-``` r
-# install.packages("devtools")
-devtools::install_github("idea-analytics/ideacolors")
+```{r install, eval=FALSE}
+# install.packages("pak")
+pak::pkg_install("idea-analytics/ideacolors")
 ```
+
 ## Examples
 
 Here we can use `scale_idea_colors` and `theme_idea_light`
