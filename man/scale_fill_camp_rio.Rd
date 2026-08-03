@@ -14,7 +14,7 @@ scale_fill_camp_rio(
 )
 }
 \arguments{
-\item{palette}{Choose from 'idea_palettes' list}
+\item{palette}{Choose from 'camp_rio_palettes_2022' list}
 
 \item{discrete}{whether to use a discrete colour palette}
 
@@ -23,7 +23,7 @@ scale_fill_camp_rio(
 
 \item{reverse}{If `TRUE``, the direction of the color ramp is reversed.}
 
-\item{year}{Defaults to the most recent branding guidelines (year = 2024), but year = 2019 also available}
+\item{year}{Defaults to the most recent branding guidelines (year = 2022)}
 
 \item{...}{additional arguments to pass to scale_color_gradientn}
 }
