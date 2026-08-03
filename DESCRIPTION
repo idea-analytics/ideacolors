@@ -18,7 +18,7 @@ Imports:
     grDevices,
     viridis,
     ggplot2
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.3
 Suggests: 
     tidyverse,
     scales,
