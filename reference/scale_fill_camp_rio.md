@@ -19,7 +19,7 @@ scale_fill_camp_rio(
 
 - palette:
 
-  Choose from 'idea_palettes' list
+  Choose from 'camp_rio_palettes_2022' list
 
 - discrete:
 
@@ -36,8 +36,7 @@ scale_fill_camp_rio(
 
 - year:
 
-  Defaults to the most recent branding guidelines (year = 2024), but
-  year = 2019 also available
+  Defaults to the most recent branding guidelines (year = 2022)
 
 - ...:
 

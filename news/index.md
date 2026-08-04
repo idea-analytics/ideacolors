@@ -1,5 +1,19 @@
 # Changelog
 
+## ideacolors 2.0.1
+
+This is a patch release updating the documentation:
+
+- fix `scales_camp_rio()` params
+  ([\#10](https://github.com/idea-analytics/ideacolors/issues/10))
+- replace `devtools::install_github()` with
+  [`pak::pkg_install()`](https://pak.r-lib.org/reference/pkg_install.html)
+  in README
+  ([\#9](https://github.com/idea-analytics/ideacolors/issues/9))
+
+and adds an initial suite of tests for at least one function in each
+family of functions.
+
 ## ideacolors 2.0.0
 
 ### New features
