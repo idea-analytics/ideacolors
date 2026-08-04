@@ -9,7 +9,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/idea-analytics/ideacolors/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/idea-analytics/ideacolors/blob/v2.0.1/DESCRIPTION)
 
 Haid C, Macapagal S (2026). *ideacolors: Helpers for using IDEA and Camp
 RIO colors with ggplot2*. R package version 2.0.1,
