@@ -1,14 +1,14 @@
 Package: ideacolors
 Type: Package
-Title: Helpers for using IDEA colors with ggplot2
-Version: 2.0.0
+Title: Helpers for using IDEA and Camp RIO colors with ggplot2
+Version: 2.0.1
 Authors@R: c(
-    person("Chris", "Haid", email = "christopher.haid@ideapublicschools.org", role = c("cre", "aut")),
-    person("Steven", "Macapagal", email = "steven.macapagal@ideapublicschools.org", role = "aut")
+    person("Chris", "Haid", role = "aut"),
+    person("Steven", "Macapagal", email = "steven.macapagal@ideapublicschools.org", role = c("cre", "aut"))
   )
 Description: >
     Provides a simple set of 'ggplot2' themes and scales
-    that are based on IDEA Public School's and Camp RIO's branding guidelines.
+    that are based on IDEA Public Schools' and Camp RIO's branding guidelines.
 License: MIT + file LICENSE
 URL: https://idea-analytics.github.io/ideacolors/index.html, https://github.com/idea-analytics/ideacolors
 BugReports: https://github.com/idea-analytics/ideacolors/issues
@@ -18,10 +18,12 @@ Imports:
     grDevices,
     viridis,
     ggplot2
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.3
 Suggests: 
     tidyverse,
     scales,
     knitr,
-    rmarkdown
+    rmarkdown,
+    testthat (>= 3.0.0)
 VignetteBuilder: knitr
+Config/testthat/edition: 3

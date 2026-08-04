@@ -35,15 +35,36 @@
 #' @export
 #'
 #' @importFrom ggplot2 discrete_scale scale_color_gradientn
-scale_color_camp_rio <- function(palette="div",
-                                 discrete = TRUE,
-                                 alpha = 1,
-                                 reverse = FALSE,
-                                 year = 2022, ...) {
+scale_color_camp_rio <- function(
+  palette = "div",
+  discrete = TRUE,
+  alpha = 1,
+  reverse = FALSE,
+  year = 2022,
+  ...
+) {
   if (discrete) {
-    ggplot2::discrete_scale("colour", "camp_rio", palette=camp_rio_palette_ramp(palette, alpha = alpha, reverse = reverse, year = year), ...)
+    ggplot2::discrete_scale(
+      "colour",
+      "camp_rio",
+      palette = camp_rio_palette_ramp(
+        palette,
+        alpha = alpha,
+        reverse = reverse,
+        year = year
+      ),
+      ...
+    )
   } else {
-    ggplot2::scale_color_gradientn(colours = camp_rio_palette_ramp(palette, alpha = alpha, reverse = reverse, year = year, ...)(256))
+    ggplot2::scale_color_gradientn(
+      colours = camp_rio_palette_ramp(
+        palette,
+        alpha = alpha,
+        reverse = reverse,
+        year = year,
+        ...
+      )(256)
+    )
   }
 }
 
@@ -52,13 +73,12 @@ scale_color_camp_rio <- function(palette="div",
 scale_colour_camp_rio <- scale_color_camp_rio
 
 
-
 #' Camp RIO fill palette for ggplot2
 #'
-#' @param palette Choose from 'idea_palettes' list
+#' @param palette Choose from 'camp_rio_palettes_2022' list
 #'
 #' @inheritParams viridis::scale_fill_viridis
-#' @inheritParams idea_palette_ramp
+#' @inheritParams camp_rio_palette_ramp
 #'
 #' @param discrete whether to use a discrete colour palette
 #'
@@ -74,16 +94,35 @@ scale_colour_camp_rio <- scale_color_camp_rio
 #' @importFrom viridis scale_fill_viridis
 #'
 #' @export
-scale_fill_camp_rio <- function(palette="div",
-                                discrete = TRUE,
-                                alpha=1,
-                                reverse = TRUE,
-                                year = 2022, ...) {
+scale_fill_camp_rio <- function(
+  palette = "div",
+  discrete = TRUE,
+  alpha = 1,
+  reverse = TRUE,
+  year = 2022,
+  ...
+) {
   if (discrete) {
-    discrete_scale("fill", "camp_rio", palette=camp_rio_palette_ramp(palette, alpha = alpha, reverse = reverse, year = year), ...)
-  }
-  else {
-    scale_fill_gradientn(colours = camp_rio_palette_ramp(palette, alpha = alpha, reverse = reverse, year = year)(256), ...)
+    discrete_scale(
+      "fill",
+      "camp_rio",
+      palette = camp_rio_palette_ramp(
+        palette,
+        alpha = alpha,
+        reverse = reverse,
+        year = year
+      ),
+      ...
+    )
+  } else {
+    scale_fill_gradientn(
+      colours = camp_rio_palette_ramp(
+        palette,
+        alpha = alpha,
+        reverse = reverse,
+        year = year
+      )(256),
+      ...
+    )
   }
 }
-
